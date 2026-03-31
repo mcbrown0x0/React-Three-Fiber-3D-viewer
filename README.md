@@ -1,8 +1,8 @@
 # 🚀 3D Model Viewer – Interactive Web-Based 3D Exploration Tool
 
 🌐 **Live Demo:** https://3d-viewer-eight.vercel.app  
-📂 **Repository:** https://github.com/Omkarkumbhar47/3D-Viewer  
-👨‍💻 **Author:** Omkar Kumbhar
+📂 **Repository:** https://github.com/mcbrown0x0/React-Three-Fiber-3D-viewer  
+👨‍💻 **Author:** Marc Brown
 
 ---
 
@@ -204,9 +204,8 @@ Feel free to fork the repo and submit a PR 🚀
 
 ## 🔗 Connect With Me
 
-* Portfolio: https://v2-portfolio-navy.vercel.app/
-* LinkedIn: https://linkedin.com/in/omkar-kumbhar-291168259/
-* Email: [kumbharomkar747@gmail.com](mailto:kumbharomkar747@gmail.com)
+* Portfolio: https://marcbrown.contra.com/
+* Email: [mcbrown10130@gmail.com](mailto:mcbrown10130@gmail.com)
 
 ---
 
